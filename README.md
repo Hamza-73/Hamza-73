@@ -1,5 +1,5 @@
 # 💫 About Me:
-👋 Hi there! I'm Muhammad Ameer Hamza Khan,<br>a passionate frontend web developer with a keen interest in crafting seamless<br>user experiences and intuitive interfaces. I'm currently diving deep into the world of<br>MERN stack (MongoDB, Express.js, React, Node.js) to build robust and dynamic web applications. <br>My journey in the tech world has been nothing short of exciting, and I thrive on the challenges that coding presents.
+I am a passionate Full-Stack Developer and freelancer with experience in building scalable and user-friendly web applications. I have a strong foundation in both front-end and back-end technologies, and I am always looking to learn and grow. Let's turn ideas into reality and create seamless experiences together.
 
 
 ## 🌐 Socials:
