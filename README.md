@@ -1,5 +1,5 @@
 # 💫 About Me:
-I am a passionate Full-Stack Developer and freelancer with experience in building scalable and user-friendly web applications. I have a strong foundation in both front-end and back-end technologies, and I am always looking to learn and grow. Let's turn ideas into reality and create seamless experiences together.
+I am a passionate Full-Stack Developer and freelancer with experience in building scalable and user-friendly web applications. I have a strong foundation in both Frontend and Backend technologies, and I am always looking to learn and grow. Let's turn ideas into reality and create seamless experiences together.
 
 
 ## 🌐 Socials:
