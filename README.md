@@ -1,18 +1,34 @@
-# 💫 About Me:
-I am a passionate Full-Stack Developer and freelancer with experience in building scalable and user-friendly web applications. I have a strong foundation in both Frontend and Backend technologies, and I am always looking to learn and grow. Let's turn ideas into reality and create seamless experiences together.
+# Hi, I'm Ameer Hamza Khan
 
+Full-stack software engineer based in Lahore, Pakistan. I build Next.js and MERN applications at Visor Dynamics, with a focus on API design, PostgreSQL/PostGIS data modeling, Docker-based deployments and AI integration (YOLO computer vision, LangChain tool-calling).
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/mameerhamzakhan) [![Stack Overflow](https://img.shields.io/badge/-Stackoverflow-FE7A16?logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/https://stackoverflow.com/users/19319373/ameer-hamza-khan) 
+[![Portfolio](https://img.shields.io/badge/Portfolio-ameerhamza--portfolio.netlify.app-0A0A0A?style=flat)](https://ameerhamza-portfolio.netlify.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ameer-hamza-4a8279229)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:ameerhamzakhan9744@gmail.com)
 
-# 💻 Tech Stack:
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![GIT](https://img.shields.io/badge/Git-fc6d26?style=for-the-badge&logo=git&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Hamza-73&theme=tokyonight&hide_border=true&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=Hamza-73&theme=tokyonight&hide_border=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Hamza-73&theme=tokyonight&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
+## Tech stack
 
----
-[![](https://visitcount.itsvg.in/api?id=Hamza-73&icon=2&color=0)](https://visitcount.itsvg.in)
+**Languages:** JavaScript, TypeScript, Python
+**Frontend:** Next.js, React, Tailwind CSS, Shadcn, GSAP, Framer Motion, MapLibre, Cesium.js
+**Backend:** Node.js, Express, NestJS, Socket.IO
+**Data:** PostgreSQL, PostGIS, MongoDB, Prisma, Drizzle, Supabase, Neon
+**AI:** YOLO, LangChain
+**DevOps:** Docker, Linux, Git, Vercel, Railway
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat&logo=prisma&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
+
+## Community
+
+Microsoft Learn Student Ambassador and Vice President of MLSA GCU Lahore, General Secretary of the IEEE GCU Student Branch, and Ambassador for the AI Community of Pakistan. I have hosted webinars and mentored 35+ students on web development and the MERN stack.
+
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Hamza-73&theme=tokyonight&hide_border=true&layout=compact)
